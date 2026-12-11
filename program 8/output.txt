@@ -1,0 +1,15 @@
+Enter student email address:
+Enter prefix to check:
+Enter text to search for:
+Enter second email for comparison:
+1. Original length: 23
+2. Username: STUDENT
+3. Domain: BMSCE.AC.IN
+   Institution domain: true
+4. Lowercase: student@bmsce.ac.in
+5. Starts with prefix: true
+6. Ends with institution domain: true
+7. Updated domain: STUDENT@cse.bmsce.ac.in
+8. Contains text: true
+9. Trimmed: [STUDENT@BMSCE.AC.IN]
+10. Equal ignoring case: true
