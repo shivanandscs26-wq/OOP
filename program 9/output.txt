@@ -1,0 +1,8 @@
+--- Without synchronization (forced race) ---
+Customer A booked seat 1.
+Customer B booked seat 1.
+Successful bookings for one seat: 2
+--- With synchronization ---
+Customer A booked seat 1.
+Customer B: seat 1 already booked.
+Successful bookings for one seat: 1
