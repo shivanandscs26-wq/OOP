@@ -1,0 +1,5 @@
+--- Parking Charges ---
+KA01AB1234 | Two-wheeler | 5 hours | Rs. 70.00
+KA02CD5678 | Four-wheeler | 4 hours | Rs. 160.00
+KA03EF1111 | Two-wheeler | 2 hours | Rs. 40.00
+KA04GH2222 | Four-wheeler | 0 hours | Rs. 0.00
