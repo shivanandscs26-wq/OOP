@@ -1,0 +1,7 @@
+Rejected: Insufficient balance.
+--- Transaction Report ---
+Account: ACC1001
+Opening: Rs. 5000.00 | Balance: Rs. 5000.00
+Deposit: Rs. 1500.00 | Balance: Rs. 6500.00
+Withdrawal: Rs. 1200.00 | Balance: Rs. 5300.00
+Closing balance: Rs. 5300.00
