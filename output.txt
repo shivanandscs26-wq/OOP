@@ -1,0 +1,13 @@
+Enter number of reservation attempts:
+Attempt 1: enter seat number:
+Seat 2 reserved successfully.
+Transaction completed: SUCCESS
+Attempt 2: enter seat number:
+Booking error: Seat 2 is booked.
+Transaction completed: FAILED
+Attempt 3: enter seat number:
+Invalid seat: Seat must be between 1 and 5.
+Transaction completed: FAILED
+Attempt 4: enter seat number:
+Invalid input: enter an integer.
+Transaction completed: FAILED
