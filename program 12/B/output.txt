@@ -1,0 +1,15 @@
+Registered: 1BM26CS001
+Registered: 1BM26CS002
+Already registered: 1BM26CS001
+--- Registered Students (Iterator) ---
+1BM26CS001 | Ananya | CSE | CGPA 8.75
+1BM26CS002 | Rohan | CSE | CGPA 8.10
+Total registered: 2
+Found: 1BM26CS001 | Ananya | CSE | CGPA 8.75
+Not found: UNKNOWN
+Removed: 1BM26CS002
+Not found: UNKNOWN
+Not found: 1BM26CS002
+--- Registered Students (Iterator) ---
+1BM26CS001 | Ananya | CSE | CGPA 8.75
+Total registered: 1

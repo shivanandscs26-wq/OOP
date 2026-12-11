@@ -1,0 +1,14 @@
+--- Bus Route (zero-based positions) ---
+Added at end: Majestic
+Added at end: Jayanagar
+Added at beginning: City Station
+Added at index 2: Town Hall
+Route: City Station -> Majestic -> Town Hall -> Jayanagar
+Town Hall found at index 2
+Stop not found: Airport
+Removed: Town Hall
+Removed at index 0: City Station
+Stop not found: Airport
+Invalid insertion position: 99
+Invalid removal position: 99
+Route: Majestic -> Jayanagar
