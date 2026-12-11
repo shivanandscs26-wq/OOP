@@ -1,0 +1,10 @@
+3
+1BM26CS001
+Ananya
+40
+1BM26CS002
+Rohan
+39
+1BM26CS003
+Meera
+-1

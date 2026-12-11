@@ -1,0 +1,8 @@
+Enter number of students:
+Enter USN, name, marks on separate lines:
+Enter USN, name, marks on separate lines:
+Enter USN, name, marks on separate lines:
+--- Examination Results ---
+1BM26CS001 | Ananya | Marks: 40 | Result: PASS
+1BM26CS002 | Rohan | Marks: 39 | Result: FAIL
+1BM26CS003 | Meera | Marks: -1 | Result: ABSENT
