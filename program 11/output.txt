@@ -1,0 +1,7 @@
+Enter alphanumeric patient ID:
+Enter assigned doctor:
+Enter numeric patient ID (stored as String):
+Enter assigned doctor:
+--- Hospital Patient Records ---
+Patient ID: PAT101 | Doctor: Dr. Rao
+Patient ID: 00234 | Doctor: Dr. Shah
