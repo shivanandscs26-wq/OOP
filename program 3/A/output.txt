@@ -1,0 +1,9 @@
+Source ID: 101
+Source Name: Solar Panel
+Energy Generated: 4000.0 kWh
+Efficiency: 80.0%
+
+Source ID: 102
+Source Name: Wind Turbine
+Energy Generated: 6400.0 kWh
+Efficiency: 80.0%
