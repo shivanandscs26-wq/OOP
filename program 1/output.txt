@@ -1,0 +1,10 @@
+Enter number of students:
+Student 1
+Enter USN (1 to 10 characters):
+Enter name:
+Student 2
+Enter USN (1 to 10 characters):
+Enter name:
+--- Student Details ---
+USN: 1BM26CS001 | Name: Ananya Rao
+USN: 1BM26CS002 | Name: Rohan Kumar
